@@ -20,4 +20,4 @@ Copyright (c) 2026 szsoar. All rights reserved.
 - Tone.js (MIT)
 - FFmpeg（按其自身许可分发，仅作为独立可执行程序调用）
 
-问题联系：你的联系方式
+问题联系：admin@szsoar.com
